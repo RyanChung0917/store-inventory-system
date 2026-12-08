@@ -1,10 +1,13 @@
 *.o
 *.exe
+*.png
 inventory
 checker
 output.txt
 assignment.pdf
+images/
 tests/
 runs/
 README.md
 checker.c
+report.md
