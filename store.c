@@ -501,6 +501,7 @@ void CHECKOUT(char *cid){
     revenue += total;
     cogs += cost;
     gift_cost += g_cost;
+    have_discount = 0;
 
     close_cart(cid);
 }
